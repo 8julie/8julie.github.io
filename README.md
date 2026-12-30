@@ -1,8 +1,10 @@
-# 8julie.github.io
+# [8julie.github.io](https://8julie.github.io/)
 I am very lazy!
 
-[8julie.github.io](https://8julie.github.io/)
+Thank you to Chad Baldwin for this [guide](https://chadbaldwin.net/2021/03/14/how-to-build-a-sql-blog.html) I am so lazy I did not even make my own GH page
 
 ## Todo
-- Edit home page at config.yml
-- 
+- [x] Edit details `config.yml`
+- [ ] Add a [404 page](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site)
+- [ ] Edit the home page at `index.md`
+- [ ] Make posts in `/_posts/`
