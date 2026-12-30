@@ -6,5 +6,6 @@ Thank you to Chad Baldwin for this [guide](https://chadbaldwin.net/2021/03/14/ho
 ## Todo
 - [x] Edit details `config.yml`
 - [ ] Add a [404 page](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site)
-- [ ] Edit the home page at `index.md`
+- [x] Edit the home page at `index.md`
 - [ ] Make posts in `/_posts/`
+- [ ] GH codespaces?
