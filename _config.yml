@@ -2,7 +2,8 @@
 
 title: "Julie's blog"
 author: "Julie Bui"
-description: "Welcome to my blog. Doing is better than not doing!" # This will show up in places like twitter, linkedin, etc, if you share your sites url as a post.
+description: "Welcome to my blog. Doing is better than not doing!" 
+# This will show up in places like twitter, linkedin, etc, if you share your sites url as a post.
 
 # Email / Social media user names used by the minima theme:
 # All of these are optional and can be removed or commented out
@@ -21,7 +22,7 @@ description: "Welcome to my blog. Doing is better than not doing!" # This will s
 ######### Nothing below needs to be changed (unless you know what you're doing) #########
 #########################################################################################
 
-theme: "minima"
+theme: "garth-jekyll-theme"
 
 rss: rss
 
