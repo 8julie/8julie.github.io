@@ -9,3 +9,7 @@ Thank you to Chad Baldwin for this [guide](https://chadbaldwin.net/2021/03/14/ho
 - [x] Edit the home page at `index.md`
 - [ ] Make posts in `/_posts/`
 - [ ] GH codespaces?
+
+
+## Navigation[
+Build status](https://github.com/8julie/8julie.github.io/actions?query=is%3Aqueued)
