@@ -22,7 +22,7 @@ description: "Welcome to my blog. Doing is better than not doing!"
 ######### Nothing below needs to be changed (unless you know what you're doing) #########
 #########################################################################################
 
-theme: "garth-jekyll-theme"
+theme: "minima"
 
 rss: rss
 
