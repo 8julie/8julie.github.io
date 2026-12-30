@@ -1,5 +1,3 @@
-Here you can say lots of fun things about your site.
+# Welcome
 
-Maybe say a some things about yourself.
-
-Or maybe what you plan to blog about.
+Although I haven't been as engaged in writing as I'd like to be, I'd like to try again. This project is an attempt to host and distribute blog posts. I love being nosy and talking about the things I read. More to come!
